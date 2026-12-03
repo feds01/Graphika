@@ -233,9 +233,9 @@ class Axis {
             this.graph.ctx.textBaseline = "middle";
 
             for (const label of this.scaleLabels) {
-                if (
-                    !(this.manager.sharedAxisZero && label.toString() === "0")
-                ) {
+                if (!(
+                    this.manager.sharedAxisZero && label.toString() === "0"
+                )) {
                     const y_offset = offset * this.graph.gridRectSize.y;
                     const tickY = this.graph.lengths.yBegin + y_offset;
                     const xAxisY =
