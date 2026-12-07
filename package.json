@@ -33,7 +33,7 @@
         "docs:typedoc": "typedoc"
     },
     "devDependencies": {
-        "globals": "^17.14.0",
+        "globals": "^17.15.0",
         "oxfmt": "^0.81.0",
         "oxlint": "^1.95.0",
         "rolldown": "^1.3.4",
