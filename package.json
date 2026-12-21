@@ -27,10 +27,10 @@
         "fmt": "oxfmt",
         "lint": "oxlint",
         "check": "tsc --noEmit",
-        "docs:dev": "npm run docs:typedoc && vitepress dev docs",
-        "docs:build": "npm run docs:typedoc && vitepress build docs",
-        "docs:preview": "vitepress preview docs",
-        "docs:typedoc": "typedoc"
+        "docs:dev": "npm --prefix docs run dev",
+        "docs:build": "npm --prefix docs run build",
+        "docs:preview": "npm --prefix docs run preview",
+        "docs:typedoc": "npm --prefix docs run typedoc"
     },
     "devDependencies": {
         "globals": "^17.15.0",
@@ -38,15 +38,7 @@
         "oxlint": "^1.98.0",
         "rolldown": "^1.5.1",
         "tslib": "^2.9.1",
-        "typedoc": "^0.28.20",
-        "typedoc-plugin-markdown": "^4.14.1",
-        "typescript": "^6.0.3",
-        "vitepress": "^1.6.4",
+        "typescript": "^7.1.2",
         "vitest": "^5.1.2"
-    },
-    "overrides": {
-        "vitepress": {
-            "vite": "^6.4.6"
-        }
     }
 }

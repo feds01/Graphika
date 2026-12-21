@@ -5,3 +5,13 @@ updates:
       schedule:
           interval: daily
       open-pull-requests-limit: 10
+    - package-ecosystem: npm
+      directory: "/docs"
+      schedule:
+          interval: daily
+      open-pull-requests-limit: 10
+      ignore:
+          # typedoc needs the TypeScript 6 API: drop this once a typedoc
+          # release supports TypeScript 7 (TypeStrong/typedoc#3098)
+          - dependency-name: typescript
+            versions: [">=7"]

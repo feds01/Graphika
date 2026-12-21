@@ -1,8 +1,9 @@
 {
     "$schema": "https://typedoc.org/schema.json",
-    "entryPoints": ["./src/**/*.ts"],
+    "entryPoints": ["../src/**/*.ts"],
     "entryPointStrategy": "expand",
-    "out": "./docs/reference",
+    "out": "./reference",
+    "tsconfig": "../tsconfig.json",
     "gitRevision": "main",
     "plugin": ["typedoc-plugin-markdown"],
     "outputFileStrategy": "modules",
