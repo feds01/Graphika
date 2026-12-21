@@ -27,7 +27,7 @@
         "fmt": "oxfmt",
         "lint": "oxlint",
         "check": "tsc --noEmit",
-        "docs:dev": "vitepress dev docs",
+        "docs:dev": "npm run docs:typedoc && vitepress dev docs",
         "docs:build": "npm run docs:typedoc && vitepress build docs",
         "docs:preview": "vitepress preview docs",
         "docs:typedoc": "typedoc"
