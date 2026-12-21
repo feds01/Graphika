@@ -40,7 +40,7 @@
         "tslib": "^2.9.1",
         "typedoc": "^0.28.20",
         "typedoc-plugin-markdown": "^4.14.1",
-        "typescript": "^6.0.3",
+        "typescript": "^7.1.2",
         "vitepress": "^1.6.4",
         "vitest": "^5.1.2"
     },
