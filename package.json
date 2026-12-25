@@ -33,7 +33,7 @@
         "docs:typedoc": "npm --prefix docs run typedoc"
     },
     "devDependencies": {
-        "globals": "^17.15.0",
+        "globals": "^17.15.1",
         "oxfmt": "^0.83.0",
         "oxlint": "^1.98.0",
         "rolldown": "^1.5.1",
